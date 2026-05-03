@@ -18,3 +18,19 @@ It allows users to play piano notes using both keyboard inputs and mouse clicks.
 ## How to Run
 
 1. Install dependencies:
+   pip install pygame
+2. Run the script:
+   python main.py
+
+
+## Usage
+- Use your keyboard keys to play notes  
+- Or click on the piano keys using your mouse  
+
+## Note
+Audio files (`.mp3`) must be present in the correct folder for sound playback.
+
+---
+
+## Project Purpose
+This project was built as a learning exercise to explore GUI development, event handling, and audio integration in Python.
